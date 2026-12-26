@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0-alpha.2",
+  "tag": "v0.1.0-alpha.2",
+  "prerelease": true,
+  "published_at": "2026-12-26T19:53:05Z",
+  "release_url": "https://github.com/ff-tech-xyz/meepville-updater/releases/tag/v0.1.0-alpha.2",
+  "notes_url": "https://pyrehaven.xyz/news/meepville-0-1-alpha-2",
+  "platforms": {
+    "windows": {
+      "filename": "MeepVille-0.1-Alpha-2-Windows.exe",
+      "url": "https://github.com/ff-tech-xyz/meepville-updater/releases/download/v0.1.0-alpha.2/MeepVille-0.1-Alpha-2-Windows.exe",
+      "size": 163019864,
+      "sha256": "abed7d40a66d77e5e4b872fbbdc5261b4528f040e4f73d750a0050a3449508cf"
+    },
+    "macos": {
+      "filename": "MeepVille-0.1-Alpha-2-macOS.zip",
+      "url": "https://github.com/ff-tech-xyz/meepville-updater/releases/download/v0.1.0-alpha.2/MeepVille-0.1-Alpha-2-macOS.zip",
+      "size": 84292478,
+      "sha256": "6af757f7a9b807ce1d0a7a9ca29b39caeb36ef8a3063921bddef3d976b2f6289"
+    },
+    "linux": {
+      "filename": "MeepVille-0.1-Alpha-2-Linux.x86_64",
+      "url": "https://github.com/ff-tech-xyz/meepville-updater/releases/download/v0.1.0-alpha.2/MeepVille-0.1-Alpha-2-Linux.x86_64",
+      "size": 134333272,
+      "sha256": "d54db7f66108c907167630f92bc8831ab2a4e33522e456e83e7e2e64121130b2"
+    }
+  }
+}
