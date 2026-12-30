@@ -1,28 +1,28 @@
 {
-  "version": "0.1.0-alpha.2",
-  "tag": "v0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
+  "tag": "v0.1.0-alpha.3",
   "prerelease": true,
-  "published_at": "2026-12-26T19:53:05Z",
-  "release_url": "https://github.com/ff-tech-xyz/meepville-updater/releases/tag/v0.1.0-alpha.2",
-  "notes_url": "https://pyrehaven.xyz/news/meepville-0-1-alpha-2",
+  "published_at": "2026-12-30T16:59:33Z",
+  "release_url": "https://github.com/ff-tech-xyz/meepville-updater/releases/tag/v0.1.0-alpha.3",
+  "notes_url": "https://pyrehaven.xyz/news/meepville-0-1-alpha-3",
   "platforms": {
     "windows": {
-      "filename": "MeepVille-0.1-Alpha-2-Windows.exe",
-      "url": "https://github.com/ff-tech-xyz/meepville-updater/releases/download/v0.1.0-alpha.2/MeepVille-0.1-Alpha-2-Windows.exe",
-      "size": 163019864,
-      "sha256": "abed7d40a66d77e5e4b872fbbdc5261b4528f040e4f73d750a0050a3449508cf"
+      "filename": "MeepVille-0.1-Alpha-3-Windows.exe",
+      "url": "https://github.com/ff-tech-xyz/meepville-updater/releases/download/v0.1.0-alpha.3/MeepVille-0.1-Alpha-3-Windows.exe",
+      "size": 173808424,
+      "sha256": "7930307d22a8e9ab243c670c7ac1ba2db3262b6b30a1e5137825823702cc55c3"
     },
     "macos": {
-      "filename": "MeepVille-0.1-Alpha-2-macOS.zip",
-      "url": "https://github.com/ff-tech-xyz/meepville-updater/releases/download/v0.1.0-alpha.2/MeepVille-0.1-Alpha-2-macOS.zip",
-      "size": 84292478,
-      "sha256": "6af757f7a9b807ce1d0a7a9ca29b39caeb36ef8a3063921bddef3d976b2f6289"
+      "filename": "MeepVille-0.1-Alpha-3-macOS.zip",
+      "url": "https://github.com/ff-tech-xyz/meepville-updater/releases/download/v0.1.0-alpha.3/MeepVille-0.1-Alpha-3-macOS.zip",
+      "size": 94894535,
+      "sha256": "cdcf519f39143864022af7fdad71a46bba344241d081ae5eebb9dfb99db8bfe0"
     },
     "linux": {
-      "filename": "MeepVille-0.1-Alpha-2-Linux.x86_64",
-      "url": "https://github.com/ff-tech-xyz/meepville-updater/releases/download/v0.1.0-alpha.2/MeepVille-0.1-Alpha-2-Linux.x86_64",
-      "size": 134333272,
-      "sha256": "d54db7f66108c907167630f92bc8831ab2a4e33522e456e83e7e2e64121130b2"
+      "filename": "MeepVille-0.1-Alpha-3-Linux.x86_64",
+      "url": "https://github.com/ff-tech-xyz/meepville-updater/releases/download/v0.1.0-alpha.3/MeepVille-0.1-Alpha-3-Linux.x86_64",
+      "size": 145121832,
+      "sha256": "762dbf79dd9124d6e8316ff20bd3bc61682a6d4f2716866cfe81553abca8b745"
     }
   }
 }
